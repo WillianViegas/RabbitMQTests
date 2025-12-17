@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "8YSj8RKz4P0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\USER\\source\\repos\\RabbitMQTests\\RabbitMQTests\\RabbitMQTests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.0\\microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.0\\microsoft.extensions.logging.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\USER\\.nuget\\packages\\rabbitmq.stream.client\\1.9.3\\rabbitmq.stream.client.1.9.3.nupkg.sha512",
+    "C:\\Users\\USER\\.nuget\\packages\\system.io.hashing\\9.0.0\\system.io.hashing.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
